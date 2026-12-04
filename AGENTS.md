@@ -7,6 +7,11 @@ Static website for **Asheville Mardi Gras**, an all-volunteer 501(c)(3) non-prof
 the old Wix site (ashevillemardigras.org). Built with **Astro 7**. It outputs plain static HTML with no
 server, database, or UI framework. `DESIGN.md` explains the design direction; `README.md` covers content updates.
 
+**Zeffy** (zeffy.com) is the platform for memberships, donations, event ticketing, and the newsletter/volunteer
+email signups. The site only links to or embeds Zeffy pages. Those URLs live in `links` in `src/data/site.ts`.
+Zeffy has a REST API (`https://api.zeffy.com/api/v1/`: payments, contacts, campaigns). Its key is an
+org-wide secret, so it must never appear in client-side code or in this repo.
+
 ## Commands
 ```sh
 npm install        # once
@@ -15,6 +20,16 @@ npm run build      # static build into dist/ — MUST pass before you finish any
 npm run preview    # serve dist/
 ```
 There is no test suite or linter. `npm run build` is the check: it type-checks `.astro` frontmatter and fails on broken imports.
+
+## Publishing
+When the user says **"publish"**, do BOTH:
+1. **Git:** commit the changed files and `git push origin main`.
+2. **Wix (live site, ashevillemardigras.org):**
+   ```sh
+   npm run build:wix
+   npx --yes @wix/cli@latest release   # run `npx --yes @wix/cli@latest login` first only if not signed in
+   ```
+See "Wix static hosting" in `README.md` for details.
 
 ## Layout
 ```
@@ -50,7 +65,7 @@ public/
 8. **Forms** (`MailForm.astro`) fall back to `mailto:` until `FORM_ENDPOINT` in `src/data/site.ts` is set.
    Don't wire up a form service without asking.
 9. **Never commit** `dist/`, `node_modules/`, or `.astro/` (already in `.gitignore`).
-   Don't commit or push unless the user asks.
+   Don't commit, push, or release to Wix unless the user asks (see Publishing).
 
 ## Done means
 - `npm run build` succeeds, with 14+ pages built and no errors.
