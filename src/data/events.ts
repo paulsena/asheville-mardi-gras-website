@@ -39,7 +39,7 @@ export const events: AmgEvent[] = [
   },
   {
     slug: 'twelfth-night',
-    title: 'Twelfth Night Masquerade Party',
+    title: 'Twelfth Night Party',
     start: '2027-01-09T19:00:00-05:00',
     end: '2027-01-09T22:00:00-05:00',
     venue: 'Wicked Weed Funkatorium',
