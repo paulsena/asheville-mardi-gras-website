@@ -20,4 +20,5 @@ export const history: { year: number; theme: string; royalty: string }[] = [
   { year: 2023, theme: 'Out Of This World', royalty: 'Queen Mathilda Potter and King JimmyJ Amburgey' },
   { year: 2024, theme: 'Secret Garden', royalty: 'Queen Madonna Phillips and King Greg Hallum' },
   { year: 2025, theme: 'Animalia', royalty: 'King Tom Marshall and Queen Jill Bielawski' },
+  { year: 2026, theme: 'Life is a Carnival', royalty: 'Queen Delia Bailey and Queen Lois Jolly' },
 ];
