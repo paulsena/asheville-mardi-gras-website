@@ -1,0 +1,42 @@
+name: Publish to Wix
+
+# Every push to main (including a merged pull request) releases the site to
+# ashevillemardigras.org and adds the Wix redirect for any new page.
+# Needs the repository secret WIX_API_KEY (Wix dashboard → API Keys).
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wix-publish
+  cancel-in-progress: false
+
+env:
+  WIX_SITE_ID: 9d0ea25a-25a0-498d-8440-ff1c813d1d1d
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run build:wix
+      - name: Log in to Wix
+        run: npx --yes @wix/cli@latest login --api-key "$WIX_API_KEY"
+        env:
+          WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
+      - name: Release
+        run: npx --yes @wix/cli@latest release --comment "${GITHUB_SHA::7}"
+      - name: Add redirects for new pages
+        run: node scripts/sync-wix-redirects.mjs
+        env:
+          WIX_API_KEY: ${{ secrets.WIX_API_KEY }}
