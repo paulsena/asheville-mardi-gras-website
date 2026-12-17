@@ -5,6 +5,7 @@ export const site = {
   tagline: 'Official Home of Asheville Mardi Gras',
   email: 'ashevillemardigras@gmail.com',
   kreweEmail: 'amgkrewes@gmail.com',
+  sponsorContact: { name: 'Pauline Heyne', email: 'paulinemarieheyne@gmail.com' },
   facebook: 'https://www.facebook.com/Avlmardigras',
   facebookShare: 'https://www.facebook.com/share/1Ac5di1mJU/',
   secondLineFacebook: 'https://www.facebook.com/AshevilleSecondLine/',

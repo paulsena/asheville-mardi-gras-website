@@ -1,0 +1,46 @@
+---
+import { withBase } from '../utils/url';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import { site } from '../data/site';
+
+const contact = site.sponsorContact;
+const mailto = `mailto:${contact.email}?subject=${encodeURIComponent('Asheville Mardi Gras Sponsorship')}`;
+---
+<Base title="Become a Sponsor" description="Become an Asheville Mardi Gras business sponsor. Cash and in-kind gifts help finance the parade and are 100% tax deductible.">
+  <PageHero eyebrow="Get Involved" title="Become a Sponsor!" lede="Show some Mardi Gras love by becoming a Sponsor." />
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap split split--wide-left" style="align-items:start">
+      <div class="stack">
+        <h2 style="font-size:clamp(1.5rem,3vw,2rem)">Business Sponsors</h2>
+        <p>Our business partners show their support of Asheville Mardi Gras by contributing cash and in-kind contributions that directly impact our ability to finance the Asheville Mardi Gras Parade. Becoming a Sponsor is a great way to publicly support Asheville Mardi Gras, and your gift is 100% tax deductible.</p>
+        <p>We offer a variety of sponsor benefits at varying giving levels.</p>
+        <p class="callout">We are grateful to our Business Sponsors for their commitment to strengthening community connections through creativity, frivolity and celebration!</p>
+      </div>
+      <figure class="framed" style="transform:rotate(2deg)">
+        <img src={withBase('/images/site/home-3.webp')} alt="Two parade-goers in costume: a golden wizard and a silver robot" width="1400" height="1219" />
+      </figure>
+    </div>
+  </section>
+
+  <section class="section section--parchment">
+    <div class="wrap grid-2" style="align-items:start">
+      <article class="panel">
+        <h2 style="font-size:clamp(1.5rem,3vw,2rem)">Sponsor Perks</h2>
+        <p>Depending on your giving level, sponsors can be recognized with:</p>
+        <ul>
+          <li>your logo on our website</li>
+          <li>a shout-out in our email communications</li>
+          <li>your logo on the parade sponsorship banner</li>
+        </ul>
+      </article>
+      <div class="panel panel--gold">
+        <h2 style="font-size:clamp(1.5rem,3vw,2rem)">Let's talk</h2>
+        <p>For more info, contact {contact.name} at <a href={mailto}>{contact.email}</a>.</p>
+        <p><a class="btn btn--purple" href={mailto}><Icon name="mail" size={18} /> Contact {contact.name}</a></p>
+      </div>
+    </div>
+  </section>
+</Base>

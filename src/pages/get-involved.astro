@@ -5,7 +5,7 @@ import PageHero from '../components/PageHero.astro';
 import NewsletterSignup from '../components/NewsletterSignup.astro';
 import { links } from '../data/site';
 ---
-<Base title="Get Involved" description="Become a member, volunteer, donate, or play with the Asheville Second Line band.">
+<Base title="Get Involved" description="Become a member, volunteer, donate, sponsor, or play with the Asheville Second Line band.">
   <PageHero eyebrow="Get Involved" title="Pick your role in the parade" lede="There are a lot of ways to get involved at Asheville Mardi gras. Look around and see what suits you!" />
   <section class="section" style="padding-top:0">
     <div class="wrap cards">
@@ -31,6 +31,14 @@ import { links } from '../data/site';
           <h3>Donate $$$</h3>
           <p>We can always use donations. Parades don't grow on trees. Asheville Mardi Gras relies on the support of its members and donors to operate. As a 501(c)(3) organization, all donations are completely tax deductible.</p>
           <a class="btn btn--sm" href={links.donate} rel="noopener">Donate</a>
+        </div>
+      </article>
+      <article class="card">
+        <img src={withBase('/images/site/home-7.webp')} alt="parade jeep decorated with a giant Mardi Gras mask" width="1400" height="933" loading="lazy" />
+        <div class="card-body">
+          <h3>Become a Sponsor</h3>
+          <p>Show some Mardi Gras love as a business sponsor. Cash and in-kind gifts help finance the parade, and your gift is 100% tax deductible.</p>
+          <a class="btn btn--sm btn--purple" href={withBase('/sponsor')}>More Info</a>
         </div>
       </article>
       <article class="card">
