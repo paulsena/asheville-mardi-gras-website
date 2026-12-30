@@ -27,9 +27,8 @@ export const links = {
   twelfthNightVolunteer: 'https://signup.com/go/pRjEBki',
   paradeVolunteer: 'https://signup.com/client/invitation2/secure/12887100021/true#/invitation',
   kreweList: 'https://docs.google.com/document/d/1R7ev8ZWE8PrfZwspzSHdFEVXq2UtrZGiK5EEhaatKT0/edit?usp=sharing',
-  paradeTerms: 'https://drive.google.com/file/d/1TgM-U2JDwODo58n6EH9gjYJnMjiwcXM_/view?usp=sharing',
   royaltyNomination: 'https://docs.google.com/forms/d/e/1FAIpQLSfWqXqaKzN2naif3z3VFySmSLGDEo4S8Xvyw77iID6Nc1Vvfw/viewform?usp=header',
-  kreweRegistration: 'https://forms.gle/8MFma9XMdjNTNcpi7',
+  kreweRegistration: 'https://www.zeffy.com/en-US/ticketing/2027-parade-registration-3',
   chefMarkDragon: 'http://www.chefmarkdragon.com',
 };
 

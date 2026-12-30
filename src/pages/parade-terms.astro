@@ -1,0 +1,48 @@
+---
+import { withBase } from '../utils/url';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { links, site } from '../data/site';
+---
+<Base title="Parade Terms of Agreement" description="Rules and guidelines every krewe agrees to when registering for the Asheville Mardi Gras parade.">
+  <PageHero eyebrow="Krewes" title="Asheville Mardi Gras Parade Terms of Agreement 2027" lede="Thank you for your participation in the Asheville Mardi Gras (AMG) parade. The purpose of this parade is to celebrate the traditions of Mardi Gras, to entertain, and most importantly, to have fun. This is a family-friendly event. For the safety of all involved, there are rules and guidelines that everyone must follow. If you are a Krewe coordinator, please make sure that every member of your Krewe is aware of these rules. Additional information for the day of the parade, including parking instructions, will be sent by the Krewe Coordinator the week of the parade." />
+
+  <section class="section" style="padding-top:0">
+    <div class="wrap stack">
+      <p class="panel panel--gold"><strong>*** The parade is Sunday, February 7, 2027. The parade will roll at 3:05 PM - Rain, sleet, snow or shine***</strong></p>
+
+      <h2>Participation</h2>
+      <p>Only registered and paid groups may participate. It is highly recommended that all floats be decorated in keeping with this year’s parade theme, and that all participants are dressed appropriately. Floats must be less than 13’2” in height per city ordinances. No animals permitted without prior approval of the Krewe Coordinator. All animals and children should always be under adult supervision.</p>
+
+      <h2>Fees</h2>
+      <p>All groups must register and pay for their parade registration on our <a href={links.kreweRegistration} rel="noopener">Zeffy parade registration page</a> no later than January 31st, 2027. Registering signifies your agreement with the AMG Terms of Agreement.</p>
+
+      <h2>Lineup</h2>
+      <p>The Krewe Coordinator will determine the lineup order. Lineup will be on Southside Avenue. Please have a member of your Krewe check in at the Mardi Gras HQ tent on Southside/Coxe upon arrival for instructions. Check-in begins at 11:00 a.m. All Krewes must check in by 2:00 pm. All participants should be ready to roll by 2:45pm.</p>
+
+      <h2>During the parade</h2>
+      <p>Please stay in your place in the lineup. Ten feet of distance between each group should be kept, even when stopped. The maximum speed of all entries is 5 MPH. If your group falls behind, do your best to catch up. In no case a group should fall behind the Royal Float. Any items you are giving away (beads, coins, candy, etc.) must be distributed by hand to spectators and not thrown, for safety and insurance reasons.</p>
+
+      <h2>Vehicles and Floats</h2>
+      <p>A licensed driver must operate all motorized vehicles. Vehicles should be clean and in good condition. Windshields and rearview mirrors may not be obstructed. Vehicles towing entries should be rated for the total weight including decorations and passengers. Passengers should be fully inside the vehicle – not on the hood, wheel wells, or roof. Floats should designate at least 2 Safety Spotters – one to watch the front and left side and one to watch the right side and back. Spotters may be costumed, but not masked, so that they have a clear field of vision. One spotter should be placed where they can always maintain verbal and/or visual contact with the driver. Float passengers should be fully on the float and have something to hold on to. Legs, costumes, and decorations must be kept up and away from the sides and wheels of vehicles and floats. Floats and vehicles are subject to safety review on the day of the parade. AMG reserves the right to disallow participation to any unit deemed unsafe by our safety officer or the police.</p>
+
+      <h2>Prohibited items</h2>
+      <p>No weapons, fireworks, firecrackers, or open flames are allowed. Smoke, foam or fog machines are okay, but be respectful of those who may have chemical sensitivities. Horns, sirens, and amplified music are only allowed on the parade route during parade hours.</p>
+
+      <h2>Code of Conduct</h2>
+      <p>This is a family friendly event. No obscene or offensive costumes, gestures, language, or signs will be allowed. NO NUDITY. Political or protest signs with specific individual’s names are not allowed. Drug and alcohol use is prohibited. Parade officials and police will be stationed along the route. Please be respectful and follow their instructions.</p>
+
+      <h2>Emergencies</h2>
+      <p>In the event of any emergency, call 911 After that, contact the Parade Coordinator or speak with the nearest police officer. Stalled, malfunctioning, or disabled vehicles should be pushed to the right side of the route if possible and remain until the parade passes completely before attempting to move. If you see or hear an emergency vehicle, STOP, move fully to the right-hand side of the street, and wait until a parade official or police instruct you to proceed.</p>
+
+      <h2>After the parade</h2>
+      <p>When you return to Coxe Ave. after the parade, please help clean up your space. All floats and vehicles must be moved off Coxe by 6:00 pm when the road reopens. If you are participating in one of the many events that take place after the parade, please move your car to a public parking area.</p>
+
+      <p><strong>AMG reserves the right to eject any unit that is not following these rules.</strong></p>
+
+      <p>There is additional information <a href={withBase('/parade')}>here</a>; a map will be posted on the website as soon as all city requirements are met.</p>
+      <p>If you have any questions, email <a href={`mailto:${site.email}`}>{site.email}</a></p>
+      <p><a class="btn btn--purple" href={links.kreweRegistration} rel="noopener">Parade Registration on Zeffy</a></p>
+    </div>
+  </section>
+</Base>
